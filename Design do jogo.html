@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editor Simples de Imagem Rotacionada</title>
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      color: white;
+      font-family: sans-serif;
+    }
+    #container {
+      position: relative;
+      width: 80vw;
+      height: 80vh;
+      border: 2px solid #444;
+      overflow: visible;
+    }
+    #img {
+      position: absolute;
+      top: 0; /* ajuste vertical */
+      left: 0; /* ajuste horizontal */
+      width: 400px; /* ajuste de tamanho */
+      transform: rotate(90deg); /* rotação fixa */
+      transform-origin: top left;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <!-- COLE AQUI O SRC DA IMAGEM ABAIXO -->
+    <img id="img" src="/storage/emulated/0/Acorde/design.html/mesa.png" alt="Imagem rotacionada" />
+  </div>
+</body>
+</html>
