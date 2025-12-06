@@ -3,36 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Página 90 Graus</title>
+  <title>Página 90 Graus Funcional</title>
   <style>
     body {
       margin: 0;
       padding: 0;
-      transform: rotate(90deg);
-      transform-origin: left top;
-      width: 100vh;
-      height: 100vw;
+      background: #ececec;
       overflow: hidden;
     }
 
-    .container {
-      width: 100%;
-      height: 100%;
+    /* NOVO: container normal, nada gira aqui */
+    .container-externo {
+      width: 100vw;
+      height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
-      background: #f0f0f0;
+    }
+
+    /* APENAS a área interna gira */
+    .rotacionado {
+      transform: rotate(90deg);
+      transform-origin: center center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
     }
 
     img.responsiva {
-      max-width: 100%;
+      max-width: 100vh; /* usar altura no limite */
       height: auto;
+      display: block;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <img class="responsiva" src="IMG-20251205WA0050.jpg" alt="Imagem Responsiva" />
+  <div class="container-externo">
+    <div class="rotacionado">
+      <img class="responsiva" src="IMG-20251205WA0050.jpg" alt="Imagem" />
+    </div>
   </div>
 </body>
 </html>
